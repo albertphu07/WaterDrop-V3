@@ -1,0 +1,8 @@
+Front wheels (30.5 mm diameter)	2
+Rear wheels (39.5 mm diameter)	2
+Front axle (5 mm diameter × 51.62 mm long)	1
+Rear axle (5 mm diameter × 35.2 mm long)	1
+Front spacers (1.5 mm thick)	2
+Rear wall shims (0.3 mm thick)	2
+Rear center shim (0.4 mm thick)	1
+Front axle clips (2 mm thick)	2
