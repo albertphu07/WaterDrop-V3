@@ -12,6 +12,6 @@ This design helps maintain the car's balance and structural stability while pres
 
 ## Build Your Own!
 
-Want to build your own WaterDrop? You can download the STL files OR F3D! provided in this repository and 3D print your very own version!
+Want to build your own WaterDrop? You can download the STL files OR F3D or STEP! provided in this repository and 3D print your very own version!
 
 **HAPPY PRINTING!** 
