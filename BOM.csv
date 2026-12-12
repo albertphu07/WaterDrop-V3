@@ -1,0 +1,6 @@
+Component,Quantity,Material,Manufacturing method,Unit cost (USD),Total cost (USD),Supplier / source URL,Notes
+Main car body,,Polymaker PETG-rCF08 carbon-fiber-reinforced PETG,3D printed,,,https://www.amazon.com/Polymaker-PETG-RCF-Filament-Recycled-Reinforced/dp/B0D4PX32BY,Enter slicer-estimated print cost; do not use the full spool price.
+Front wheel mounting brackets / clips,,Polymaker PETG-rCF08 carbon-fiber-reinforced PETG,3D printed,,,https://www.amazon.com/Polymaker-PETG-RCF-Filament-Recycled-Reinforced/dp/B0D4PX32BY,Enter slicer-estimated print cost.
+Front wheels,2,,,,,,Fill in whether these were purchased or 3D printed; add actual price/source.
+Rear wheels,2,,,,,,Fill in whether these were purchased or 3D printed; add actual price/source.
+CO2 cartridge,1,,Purchased,,,,Add the cartridge cost and purchase link if it is part of your project BOM.
