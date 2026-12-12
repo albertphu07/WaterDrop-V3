@@ -29,8 +29,7 @@ The carbon-fiber-reinforced filament was selected for its material properties an
 The car was designed using Autodesk Fusion 360. The repository includes STL files for 3D printing, as well as F3D and STEP files for viewing and modifying the design.
 
 ## Demo
-
-A video of WaterDrop V3 in action will be added here.
+https://streamable.com/ghiy27
 
 ## Bill of Materials
 
