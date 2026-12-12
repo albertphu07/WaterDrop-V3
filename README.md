@@ -7,6 +7,7 @@ I wanted to challenge myself by designing something that would push my skills to
 
 # Inspiration and Engineering Design
 <img width="1917" height="1018" alt="image" src="https://github.com/user-attachments/assets/77d39e89-52e6-48b6-8b5a-e92c2e0615cc" />
+I was inspired by the smooth design Of bullet trains that looked sooooo gooood! So i pretty much used some bullet train desgins i found online and integrated it into the part. The main body is a constant transition from a thin slate to a smooth curved slope which allows the body to reduce drag from the air. It also features a chamber that is hollow to allow for weight balance and better control over the cars movement. 
 An important factor in the design was the distribution of weight. The placement of the wheels, body structure and the rear CO2 cartridge chamber was taken into consideration to maintain balance.
 The wheel arrangement gives four contact points with the track. Keeping the wheels aligned consistently was especially important to minimize unwanted directional movement and to help the car go straight.
 <img width="1862" height="880" alt="image" src="https://github.com/user-attachments/assets/f76286a8-f45e-45de-92f1-b7eb4b77a5b9" />
