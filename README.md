@@ -1,9 +1,9 @@
 # What is WaterDrop?
 
-WaterDrop is a  aerodynamic CO₂-powered car inspired by the design of high-speed bullet trains. Its  shape is designed to reduce air resistance while staying Stable.
+WaterDrop is a  aerodynamic toy car inspired by the design of high-speed bullet trains. Its  shape is designed to reduce air resistance while staying Stable.
 
 # Why I Built It?
-I wanted to challenge myself by designing something that would push my skills to their limits. I saw this project as an awesome opportunity to experiment with new shapes aerodynamics  and assemblys while improving my skills in Autodesk Fusion 360. I also wanted to see how far I could take my design ideas and turn them into a real functional 3D-printed CO₂ car.
+I wanted to challenge myself by designing something that would push my skills to their limits. I saw this project as an awesome opportunity to experiment with new shapes aerodynamics  and assemblys while improving my skills in Autodesk Fusion 360. I also wanted to see how far I could take my design ideas and turn them into a real functional 3D-printed.
 
 # WATERDROP V3
 
