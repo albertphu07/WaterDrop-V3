@@ -41,6 +41,12 @@ https://streamable.com/ghiy27
 ## Bill of Materials
 
 A `BOM.csv` file is included in the repository with the parts, quantities, prices, and purchase links used to build WaterDrop V3.
+Component,Quantity,Material,Manufacturing method,Estimated material used (g),Unit cost (USD),Total cost (USD),Supplier / source URL
+Main car body,1,Polymaker Fiberon PETG-rCF08 carbon-fiber-reinforced PETG,3D printed,58.00,1.85,1.85,https://www.amazon.com/dp/B0D4PX32BY
+Front wheel mounting brackets / clips,2,Polymaker Fiberon PETG-rCF08 carbon-fiber-reinforced PETG,3D printed,4.13,0.07,0.13,https://www.amazon.com/dp/B0D4PX32BY
+Front wheels,2,Polymaker Fiberon PETG-rCF08 carbon-fiber-reinforced PETG,3D printed,4.00,0.06,0.13,https://www.amazon.com/dp/B0D4PX32BY
+Rear wheels,2,Polymaker Fiberon PETG-rCF08 carbon-fiber-reinforced PETG,3D printed,4.00,0.06,0.13,https://www.amazon.com/dp/B0D4PX32BY
+
 
 ## Build Your Own!
 
