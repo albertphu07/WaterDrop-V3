@@ -1,17 +1,36 @@
 # What is WaterDrop?
 
-WaterDrop is a sleek, aerodynamic CO₂-powered car inspired by the design of high-speed bullet trains. Its streamlined shape is designed to reduce air resistance while maintaining stability, balance, and an agile profile.
+WaterDrop is a  aerodynamic CO₂-powered car inspired by the design of high-speed bullet trains. Its  shape is designed to reduce air resistance while staying Stable.
+
+# Why I Built It?
+I wanted to challenge myself by designing something that would push my skills to their limits. I saw this project as an awesome opportunity to experiment with new shapes aerodynamics  and assemblys while improving my skills in Autodesk Fusion 360. I also wanted to see how far I could take my design ideas and turn them into a real functional 3D-printed CO₂ car.
 
 # WATERDROP V3
 
 ![WaterDrop V3](https://github.com/user-attachments/assets/b2f263fb-f76f-4213-a903-7c1db82c8c44)
 
-WaterDrop V3 features a smooth, aerodynamic body with two front wheels secured using custom brackets and clips. The rear wheels are partially enclosed within the car's body, giving it a clean, integrated appearance.
+This design helps maintain the car's balance and  stability while preserving its shape
 
-This design helps maintain the car's balance and structural stability while preserving its distinctive shape. Every detail is designed to combine functionality, performance, and aesthetics into one compact CO₂ car.
+## Materials & Manufacturing
+
+WaterDrop V3 was 3D printed using Polymaker PETG-rCF08 carbon-fiber-reinforced filament.
+
+[Polymaker PETG-rCF Filament – Amazon](https://www.amazon.com/Polymaker-PETG-RCF-Filament-Recycled-Reinforced/dp/B0D4PX32BY)
+
+The carbon-fiber-reinforced filament was selected for its material properties and cool finish.
+
+The car was designed using Autodesk Fusion 360. The repository includes STL files for 3D printing, as well as F3D and STEP files for viewing and modifying the design.
+
+## Demo
+
+A video of WaterDrop V3 in action will be added here.
+
+## Bill of Materials
+
+A `BOM.csv` file is included in the repository with the parts, quantities, prices, and purchase links used to build WaterDrop V3.
 
 ## Build Your Own!
 
-Want to build your own WaterDrop? You can download the STL files OR F3D or STEP! provided in this repository and 3D print your very own version!
+Want to build your own WaterDrop? You can download the STL files OR F3D or STEP files provided in this repository and 3D print your very own version!
 
-**HAPPY PRINTING!** 
+HAPPY PRINTING!
