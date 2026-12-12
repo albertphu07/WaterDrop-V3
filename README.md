@@ -7,11 +7,18 @@ I wanted to challenge myself by designing something that would push my skills to
 
 # Inspiration and Engineering Design
 <img width="1917" height="1018" alt="image" src="https://github.com/user-attachments/assets/77d39e89-52e6-48b6-8b5a-e92c2e0615cc" />
-The body takes inspiration from high-speed bullet trains using a streamlined shape intended to reduce air resistance. The smooth body gives the car a overall  compact design. With a weight balanced design allowing it to move in a precisely straight line every time via a chamber on the back!
+An important factor in the design was the distribution of weight. The placement of the wheels, body structure and the rear CO2 cartridge chamber was taken into consideration to maintain balance.
+The wheel arrangement gives four contact points with the track. Keeping the wheels aligned consistently was especially important to minimize unwanted directional movement and to help the car go straight.
 <img width="1862" height="880" alt="image" src="https://github.com/user-attachments/assets/f76286a8-f45e-45de-92f1-b7eb4b77a5b9" />
 
 # Wheel Mounting & Integration
 The front wheels are attached using custom designed mounting brackets and clips. These components hold the wheels in position while allowing them to rotate. The rear wheels are  integrated into the car's body.
+
+# AI Ussage
+AI was Not Used during this Project :)
+
+# Build Instructions
+I think it is pretty self explanatory Just place the Rods into the hole and use the clips and washers and the end clips to cap it off the wheels go into the rod etc :).
 
 # WATERDROP V3
 
